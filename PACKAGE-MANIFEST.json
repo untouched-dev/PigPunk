@@ -1,0 +1,40 @@
+{
+  "name": "PigPunk MMO Konzept- und Next.js-Starterkit",
+  "version": "0.1.0",
+  "created": "2026-11-29",
+  "selected_stack": {
+    "frontend": "Next.js 16.4.6 + React 19.2.3 + TypeScript",
+    "game_engine": "Phaser 4.2.1",
+    "backend": "Existing Rust MMO server (not modified)",
+    "android": "Later optional Capacitor target"
+  },
+  "files": [
+    ".gitignore",
+    "README.md",
+    "client/.env.example",
+    "client/app/globals.css",
+    "client/app/layout.tsx",
+    "client/app/page.tsx",
+    "client/components/GameShell.tsx",
+    "client/components/GameViewport.tsx",
+    "client/eslint.config.mjs",
+    "client/game/network/GameTransport.ts",
+    "client/game/scenes/HubIsoScene.ts",
+    "client/game/world/WorldDefinition.ts",
+    "client/next-env.d.ts",
+    "client/next.config.ts",
+    "client/package.json",
+    "client/tsconfig.json",
+    "docs/00-PRODUKTKONZEPT.md",
+    "docs/01-ARCHITEKTUR.md",
+    "docs/02-VISUAL-DESIGN.md",
+    "docs/03-WELTEN-UND-PLANETEN.md",
+    "docs/04-NETZWERKVERTRAG.md",
+    "docs/05-DATEN-UND-PERSISTENZ.md",
+    "docs/06-ROADMAP.md",
+    "docs/07-ABNAHME-UND-OFFENE-PUNKTE.md",
+    "docs/08-ANDROID-OPTION.md",
+    "docs/QUELLEN.md"
+  ],
+  "status": "concept plus local client scaffold; no Rust protocol integration"
+}
